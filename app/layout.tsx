@@ -6,7 +6,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Khairi Rahimi — Mobile Computing × Campus Leadership",
   description:
-    "Portfolio of Khairi Rahimi Khyril Norrahim — Bachelor of Information Systems (Hons) Mobile Computing (CDCS270) at UiTM Kuala Terengganu, Dean's List 2025, MPP Sesi 2025/2026. Flutter developer, student leader, aspiring Technology Consultant.",
+    "Portfolio of Khairi Rahimi Khyril Norrahim — Bachelor of Computer Science (Honours) Mobile Computing (CDCS270) at UiTM Kuala Terengganu, Dean's List Semester 4 (2026), MPP Sesi 2025/2026. Flutter developer, student leader, aspiring Technology Consultant.",
   keywords: ["Khairi Rahimi", "UiTM", "MPP", "Flutter", "Next.js", "Portfolio", "Mobile Computing", "Technology Consultant"],
   authors: [{ name: "Khairi Rahimi Khyril Norrahim" }],
   openGraph: {

@@ -86,8 +86,8 @@ export function Hero() {
           </motion.h1>
 
           <motion.p variants={item} className="mt-7 max-w-xl text-pretty text-[17px] leading-relaxed text-sand-muted">
-            Information Systems student specialising in{" "}
-            <span className="text-sand">Mobile Computing</span>,{" "}
+            <span className="text-sand">Bachelor of Computer Science (Honours) Mobile Computing</span> student
+            specialising in{" "}
             <span className="text-sand">Flutter app development</span> and{" "}
             <span className="text-sand">Responsible AI</span> — and an elected MPP voice for student
             entrepreneurship and welfare. I turn campus problems into evidence, and evidence into working systems.
@@ -97,10 +97,10 @@ export function Hero() {
             <span className="inline-flex items-center gap-1.5">
               <MapPin className="h-3.5 w-3.5 text-cyber-soft" /> {profileData.institutionShort}
             </span>
+            <span>{profileData.programmeCode}</span>
             <span className="inline-flex items-center gap-1.5">
               <Award className="h-3.5 w-3.5 text-gold-soft" /> {profileData.badges[2]}
             </span>
-            <span>{profileData.programmeCode}</span>
           </motion.div>
 
           <motion.div variants={item} className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

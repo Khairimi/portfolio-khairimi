@@ -91,9 +91,9 @@ export function Roadmap() {
                     >
                       {m.period}
                     </p>
-                    <p className="mt-1.5 font-semibold leading-snug text-white">{m.title}</p>
+                    <p className="mt-1.5 text-balance font-semibold leading-snug text-white">{m.title}</p>
                     <p className="text-sm text-sand-muted">{m.place}</p>
-                    <p className="mt-1 text-xs text-sand-dim">{m.note}</p>
+                    <p className="mt-1 whitespace-pre-line text-xs text-sand-dim">{m.note}</p>
                   </div>
                 </motion.li>
               ))}

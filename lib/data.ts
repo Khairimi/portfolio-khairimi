@@ -32,7 +32,7 @@ export const profileData = {
   institution: "Universiti Teknologi MARA",
   campus: "UiTM Cawangan Terengganu, Kampus Kuala Terengganu",
   programmeCode: "CDCS270",
-  programme: "Bachelor of Information Systems (Hons) Mobile Computing",
+  programme: "Bachelor of Computer Science (Honours) Mobile Computing",
   description:
     "Menggabungkan kepimpinan mahasiswa, pembangunan aplikasi mudah alih dan penyelarasan projek untuk menyelesaikan keperluan komuniti.",
   interests: [
@@ -43,7 +43,7 @@ export const profileData = {
     "Power BI",
     "Data Visualization",
   ],
-  badges: ["MPP 2025/2026", "Mobile Computing", "Dean's List 2025", "JPK Exco Korporat", "PMDS"],
+  badges: ["MPP 2025/2026", "Mobile Computing", "Dean's List Semester 4 (2026)", "JPK Exco Korporat", "PMDS"],
   // Site-level identity & contact (used by nav, hero, footer, terminal)
   name: "Khairi Rahimi",
   handle: "khairimi",
@@ -67,11 +67,11 @@ export const projectMetrics = {
     description:
       "Jumlah penyertaan program pada 12–13 Disember 2025; bukan jumlah pelajar unik yang menerima impak sepanjang penggal MPP.",
   },
-  participantSatisfaction: {
-    id: "participant-satisfaction",
-    title: "Kepuasan Peserta",
-    value: 99,
-    unit: "%",
+  softSkillsAgreement: {
+    id: "soft-skills-agreement",
+    title: "Responden bersetuju program membina kemahiran insaniah",
+    value: 103,
+    unit: "daripada 104 responden",
     description: "Keputusan penilaian peserta Warna-Warni Warisan Terengganu (WWWT).",
   },
   externalCollaborators: {
@@ -307,12 +307,6 @@ export const projectsData: PortfolioEntry[] = [
       projectMetrics.pantunBackendTests,
     ],
     badges: ["Culture Care", "Responsible AI", "Malay Heritage"],
-    links: [
-      {
-        title: "Demo Khazanah Pantun",
-        href: "https://pantun-temp.reputely.my/",
-      },
-    ],
     notes: [
       "79% ialah padanan tema Top-3, bukan kadar kepuasan pengguna.",
       "34 undian reka bentuk ialah rekod ujian, bukan respons pengguna sebenar.",
@@ -396,18 +390,18 @@ export const achievementsData: PortfolioEntry[] = [
     notes: ["Nama kategori anugerah belum dinyatakan."],
   },
   {
-    id: "deans-list-2025",
-    title: "Dean's List 2025",
+    id: "deans-list-2026",
+    title: "Dean's List Semester 4 (2026)",
     role: "Pelajar CDCS270",
-    period: "2025",
-    description: "Menerima pengiktirafan Dean's List bagi satu semester.",
+    period: "2026",
+    description: "Menerima pengiktirafan Dean's List bagi Semester\u00a04.",
     metrics: [
       {
         id: "deans-list-semesters",
         title: "Semester Dean's List",
         value: 1,
         unit: "semester",
-        description: "Nama semester dan GPA belum dinyatakan.",
+        description: "Semester 4, 2026. GPA belum dinyatakan.",
       },
     ],
     badges: ["Academic Excellence", "Dean's List"],
@@ -446,7 +440,7 @@ export const achievementsData: PortfolioEntry[] = [
 // Impak berangka yang sesuai dipaparkan sebagai kad portfolio.
 export const statsData: Metric[] = [
   projectMetrics.culturalEventAttendance,
-  projectMetrics.participantSatisfaction,
+  projectMetrics.softSkillsAgreement,
   projectMetrics.externalCollaborators,
   projectMetrics.pantunTop3,
   projectMetrics.pantunTestSet,
@@ -533,10 +527,10 @@ export const gallery: GalleryItem[] = [
     image: "warna-warni-warisan",
     alt: "Khairi holding the Warna-Warni Warisan Terengganu festival banner for the 12–13 December 2025 event at UiTM Kuala Terengganu",
     title: "Warna-Warni Warisan Terengganu",
-    caption: "281 participants · 99% satisfaction",
+    caption: "281 participants\n103 of 104 respondents agreed the programme built soft skills",
     role: "Ketua Program · JPK Kolej Kerawang",
     date: "12–13 Disember 2025",
-    metrics: ["281 peserta", "99% kepuasan", "5 rakan luar", "Anugerah Kebudayaan Nominee"],
+    metrics: ["281 peserta", "103 daripada 104 responden setuju program membina kemahiran insaniah", "5 rakan luar", "Anugerah Kebudayaan Nominee"],
     context:
       "JPK × MPP cultural programme with Noor Arfa Batik, Lembaga Muzium, Persatuan Wau, Persatuan Gasing and Extra Joss Malaysia. 281 is programme participation, not unique students reached.",
     tag: "Culture",
@@ -619,14 +613,14 @@ export const roadmap: Milestone[] = [
     period: "Completed",
     title: "Diploma in Information Technology",
     place: "Politeknik PSP",
-    note: "First Class",
+    note: "CGPA 3.72",
     status: "done",
   },
   {
     period: "Now",
-    title: "B.IS (Hons) Mobile Computing",
+    title: "Bachelor of Computer Science (Honours) Mobile Computing",
     place: "UiTMCTKKT · CDCS270",
-    note: "Dean's List 2025 · MPP 2025/2026",
+    note: "Dean's List Semester 4 (2026)\nMPP 2025/2026",
     status: "current",
   },
   {

@@ -16,7 +16,7 @@ npm run build    # production build (verified clean)
 ## Edit content
 Everything lives in **`lib/data.ts`**: `profileData`, `projectMetrics`, `leadershipData`, `projectsData`, `achievementsData`, plus gallery captions, roadmap and skills.
 
-- **Metrics:** `null` means unavailable and is shown as "Pending Verification", never as 0. Participation counts are per activity, not unique students.
+- **Metrics:** `null` means unavailable and is shown as "Menunggu Pengesahan" on metric cards ("Pending Verification" in the terminal), never as 0. Participation counts are per activity, not unique students.
 - **LinkedIn / GitHub:** `profileData.linkedin` and `profileData.github`.
 - **Photos:** see `public/gallery/README.md`.
 - **New project:** add an entry to `projectsData`, and its tab/accent/icon to the `meta` map in `components/sections/projects.tsx`.

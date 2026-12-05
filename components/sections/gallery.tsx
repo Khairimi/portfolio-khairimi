@@ -176,7 +176,7 @@ export function Gallery() {
                       {g.title}
                     </p>
                     {(g.size === "hero" || g.size === "wide" || g.size === "tall") && (
-                      <p className="mt-1 text-xs text-sand-muted sm:text-sm">{g.caption}</p>
+                      <p className="mt-1 whitespace-pre-line text-xs text-sand-muted sm:text-sm">{g.caption}</p>
                     )}
                   </div>
                 </button>
@@ -211,7 +211,7 @@ export function Gallery() {
                 </div>
 
                 <DialogTitle className="mt-4 text-2xl font-semibold text-white">{current.title}</DialogTitle>
-                <p className={cn("mt-1 font-mono text-sm", accentText[current.accent])}>{current.caption}</p>
+                <p className={cn("mt-1 whitespace-pre-line font-mono text-sm", accentText[current.accent])}>{current.caption}</p>
 
                 <dl className="mt-5 grid gap-3 sm:grid-cols-2">
                   <div className="rounded-xl border border-sand/[0.08] bg-ink/60 p-4">

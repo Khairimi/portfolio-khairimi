@@ -154,7 +154,7 @@ export function Leadership() {
 
             <div className="relative mt-6 grid gap-3 sm:grid-cols-3">
               <MetricTile metric={projectMetrics.culturalEventAttendance} tone="emerald" glow />
-              <MetricTile metric={projectMetrics.participantSatisfaction} tone="gold" glow />
+              <MetricTile metric={projectMetrics.softSkillsAgreement} tone="gold" glow />
               <MetricTile metric={projectMetrics.externalCollaborators} tone="cyber" glow />
             </div>
 
@@ -293,7 +293,7 @@ export function Leadership() {
               <SpotlightCard glow="gold" className="h-full p-5 sm:p-6">
                 <div className="flex items-center gap-3">
                   <IconChip tone="gold">
-                    {a.id === "deans-list-2025" ? (
+                    {a.id === "deans-list-2026" ? (
                       <GraduationCap className="h-5 w-5" />
                     ) : a.id === "power-bi-simplilearn-2026" ? (
                       <BarChart3 className="h-5 w-5" />

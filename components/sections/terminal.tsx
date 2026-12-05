@@ -30,7 +30,7 @@ function bar(pct: number, width = 20) {
 
 const STAT_LABELS: Record<string, string> = {
   "cultural-event-attendance": "warisan",
-  "participant-satisfaction": "kepuasan",
+  "soft-skills-agreement": "insaniah",
   "external-collaborators": "kolaborasi",
   "pantun-top-3": "pantun top-3",
   "pantun-test-set": "test-set",

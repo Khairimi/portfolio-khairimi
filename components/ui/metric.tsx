@@ -57,7 +57,7 @@ export function MetricTile({
     >
       {pending ? (
         <span className="flex items-center gap-2 font-mono text-sm font-semibold text-gold-soft sm:text-base">
-          <Hourglass className="h-4 w-4 shrink-0" /> Pending Verification
+          <Hourglass className="h-4 w-4 shrink-0" /> Menunggu Pengesahan
         </span>
       ) : (
         <span className={cn("block font-mono text-2xl font-semibold tabular-nums tracking-tight sm:text-4xl", t.text)}>
@@ -87,7 +87,7 @@ export function MetricTile({
         )}
       </div>
       <span className="mt-1.5 block font-mono text-[10px] text-sand-dim">
-        {pending ? "in progress" : metric.unit}
+        {pending ? "dalam proses" : metric.unit}
       </span>
     </div>
   );
